@@ -1,0 +1,10 @@
+.recommendation-list { margin-top: 32px; border-top: 1px solid var(--line); max-width: 620px; }
+.recommendation-row { width: 100%; display: flex; align-items: center; gap: 14px; text-align: left; padding: 17px 2px; background: transparent; border: 0; border-bottom: 1px solid var(--line); color: var(--ink); }
+.recommendation-row span { flex: 1; display: flex; flex-direction: column; gap: 6px; }
+.recommendation-row strong { font-size: 13px; }
+.recommendation-row small { color: var(--muted); font-size: 10px; }
+.recommendation-row b { color: #789530; font: 10px 'DM Mono', monospace; white-space: nowrap; }
+.recommendation-row:hover { color: var(--green); padding-left: 8px; background: #edf3e5; }
+.state-message { color: var(--muted); font-size: 12px; padding: 24px 2px; }
+.error-message { color: #a76550; }
+.ops-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); margin-top: 32px; }.ops-metrics strong { display: flex; flex-direction: column; gap: 8px; background: var(--paper); padding: 18px; color: var(--muted); font-size: 11px; }.ops-metrics b { color: var(--green); font-size: 20px; text-transform: capitalize; }.ops-metrics small { grid-column: 1 / -1; background: var(--paper); color: var(--muted); padding: 14px 18px; font-size: 10px; }
